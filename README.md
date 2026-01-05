@@ -90,7 +90,10 @@ The dashboard helps stakeholders quickly understand trends, identify top-perform
 
 * `Dashboard_Mobile Sales.pbix` – Power BI report
 * `Day - 30 - Mobile Sales Data.xlsx` – Dataset
-* Dashboard Snapshot Image (for preview)
+* Dashboard Snapshot Image 
+
+<img width="1205" height="679" alt="Dashboard_Mobile Sales_Snapshot" src="https://github.com/user-attachments/assets/d8aae249-b8bc-4bbf-926d-5e91dcc51801" />
+
 
 ---
 
